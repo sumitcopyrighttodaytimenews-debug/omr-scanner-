@@ -1,0 +1,8 @@
+{
+  "name": "OMR Scanner",
+  "description": "Optical Mark Recognition Scanner using OpenCV and Tesseract.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
